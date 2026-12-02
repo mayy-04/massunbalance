@@ -24,7 +24,6 @@
 ## 📋 ความต้องการของระบบ (Prerequisites)
 
 * **Python 3.6** ขึ้นไป
-* **ไม่ต้องติดตั้งไลบรารีเสริม (Zero Dependencies):** ใช้เพียง Standard Library ของ Python เท่านั้น
 
 ---
 
